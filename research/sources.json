@@ -1,0 +1,47 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "reason": "親がGoogle Maps公開名・NAPを別途確認。CSVは電話・店名一致で照合済み",
+    "csvName": "祇園くらした｜湯豆腐懐石 和食",
+    "weeklyHours": {
+      "日曜日の営業時間": "12:00-15:00, 17:00-22:00",
+      "月曜日の営業時間": "12:00-15:00, 17:00-22:00",
+      "火曜日の営業時間": "12:00-15:00, 17:00-22:00",
+      "水曜日の営業時間": "12:00-15:00, 17:00-22:00",
+      "木曜日の営業時間": "12:00-15:00, 17:00-22:00",
+      "金曜日の営業時間": "12:00-15:00, 17:00-22:00",
+      "土曜日の営業時間": "12:00-15:00, 17:00-22:00"
+    },
+    "checkedDate": "2026-12-03",
+    "source": "https://www.google.com/maps?cid=10015660297542143167",
+    "method": "Google Maps public name and NAP directly verified in browser"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=10015660297542143167",
+    "https://www.gion-kurashita.com/",
+    "https://restaurant.ikyu.com/105610",
+    "https://www.instagram.com/gion.kurashita/"
+  ],
+  "photoSource": {
+    "folder": "1NoZAHWAg5VEV2C8RtxkY2ku57NH2KT-U",
+    "hero": {
+      "driveId": "1bEqaLmw1YnsEj2QDDRHVtX0RPM7P-uy5",
+      "title": "IMG_8098.PNG",
+      "width": 1179,
+      "height": 855
+    },
+    "detail": {
+      "driveId": "1FTAZl7EEjlU14QpZ8K57ePOe2XlSE4pP",
+      "title": "IMG_8100.PNG",
+      "width": 1179,
+      "height": 873
+    }
+  },
+  "omissions": [
+    "英語メニューは元投稿のみのため確約せず不掲載。",
+    "通常営業時間はGoogle CSVを優先し日英で統一。祝日・臨時変更は来店前に予約先で確認。",
+    "公式サイトは公開HTTPで200と店名・住所・電話・湯豆腐等を確認。一休は通常HTTP403だがweb取得で正しい店舗予約ページを確認。"
+  ],
+  "instagramDirectProfileVerified": true
+}
